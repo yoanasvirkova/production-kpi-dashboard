@@ -86,7 +86,7 @@ production-kpi-dashboard/
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/production-kpi-dashboard.git
+git clone https://github.com/yoanasvirkova/production-kpi-dashboard.git
 ```
 
 ---
